@@ -1,0 +1,47 @@
+name: Update TPEx & MOPS Static JSON Backup
+
+on:
+  schedule:
+    # 台北時間 (UTC+8) 週一～週五 15:45、17:30、21:00 自動執行
+    - cron: '45 7 * * 1-5'
+    - cron: '30 9 * * 1-5'
+    - cron: '0 13 * * 1-5'
+  workflow_dispatch: # 支援手動一鍵觸發測試
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-and-commit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install --quiet requests
+
+      - name: Fetch TPEx & MOPS data
+        env:
+          # 選填：若已在 GitHub Repo Settings -> Secrets 設定 Worker 中繼，會自動帶入；未設則直接直連
+          WORKER_PROXY_URL: ${{ secrets.WORKER_PROXY_URL }}
+          WORKER_TOKEN: ${{ secrets.WORKER_TOKEN }}
+          TPEX_SLEEP_SEC: '1.5'
+        run: python scripts/fetch_tpex_data.py
+
+      - name: Commit and push updated JSON files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "資料無變動，略過 commit"
+          else
+            TZ='Asia/Taipei' git commit -m "chore(data): update TPEx/MOPS JSON $(date '+%Y-%m-%d %H:%M CST')"
+            git push
+          fi
