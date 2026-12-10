@@ -1,0 +1,50 @@
+{
+  "updated_at": "2026-12-10 22:43:06 CST",
+  "files": {
+    "tpex_quotes.json": {
+      "label": "上櫃日收盤",
+      "rows": 13805,
+      "status": "ok"
+    },
+    "tpex_val.json": {
+      "label": "上櫃PE/PB/殖利率",
+      "rows": 897,
+      "status": "ok"
+    },
+    "tpex_warn.json": {
+      "label": "上櫃注意股",
+      "rows": 44,
+      "status": "ok"
+    },
+    "tpex_warn_note.json": {
+      "label": "上櫃異常註記",
+      "rows": 7,
+      "status": "ok"
+    },
+    "tpex_disposal.json": {
+      "label": "上櫃處置股",
+      "rows": 22,
+      "status": "ok"
+    },
+    "esb_quotes.json": {
+      "label": "興櫃最新統計",
+      "rows": 380,
+      "status": "ok"
+    },
+    "tpex_info.json": {
+      "label": "上櫃公司基本資料(股本/產業)",
+      "rows": 900,
+      "status": "ok"
+    },
+    "esb_info.json": {
+      "label": "興櫃公司基本資料(股本/產業)",
+      "rows": 380,
+      "status": "ok"
+    },
+    "tpex_rev.json": {
+      "label": "上櫃最新月營收",
+      "rows": 898,
+      "status": "ok"
+    }
+  }
+}
