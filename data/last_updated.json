@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 10:43:53 CST",
+  "updated_at": "2026-12-12 14:15:28 CST",
   "files": {
     "tpex_quotes.json": {
       "label": "上櫃日收盤",
@@ -13,7 +13,7 @@
     },
     "tpex_warn.json": {
       "label": "上櫃注意股",
-      "rows": 53,
+      "rows": 27,
       "status": "ok"
     },
     "tpex_warn_note.json": {
@@ -23,7 +23,7 @@
     },
     "tpex_disposal.json": {
       "label": "上櫃處置股",
-      "rows": 23,
+      "rows": 19,
       "status": "ok"
     },
     "esb_quotes.json": {
