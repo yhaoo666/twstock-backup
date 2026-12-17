@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-17 05:27:36 CST",
+  "updated_at": "2026-12-17 22:37:20 CST",
   "files": {
     "tpex_quotes.json": {
       "label": "上櫃日收盤",
-      "rows": 13766,
-      "status": "ok"
+      "status": "kept_previous",
+      "error": "HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out."
     },
     "tpex_val.json": {
       "label": "上櫃PE/PB/殖利率",
-      "rows": 897,
+      "rows": 896,
       "status": "ok"
     },
     "tpex_warn.json": {
       "label": "上櫃注意股",
-      "rows": 40,
+      "rows": 46,
       "status": "ok"
     },
     "tpex_warn_note.json": {
       "label": "上櫃異常註記",
-      "rows": 5,
+      "rows": 4,
       "status": "ok"
     },
     "tpex_disposal.json": {
       "label": "上櫃處置股",
-      "rows": 24,
+      "rows": 23,
       "status": "ok"
     },
     "esb_quotes.json": {
