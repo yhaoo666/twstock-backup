@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-24 03:24:27 CST",
+  "updated_at": "2026-12-24 23:06:23 CST",
   "files": {
     "tpex_quotes.json": {
       "label": "上櫃日收盤",
-      "rows": 13818,
+      "rows": 13776,
       "status": "ok"
     },
     "tpex_val.json": {
@@ -13,22 +13,22 @@
     },
     "tpex_warn.json": {
       "label": "上櫃注意股",
-      "rows": 47,
-      "status": "ok"
+      "status": "kept_previous",
+      "error": "525 Server Error: <none> for url: https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information"
     },
     "tpex_warn_note.json": {
       "label": "上櫃異常註記",
-      "rows": 1,
+      "rows": 6,
       "status": "ok"
     },
     "tpex_disposal.json": {
       "label": "上櫃處置股",
-      "rows": 15,
+      "rows": 12,
       "status": "ok"
     },
     "esb_quotes.json": {
       "label": "興櫃最新統計",
-      "rows": 375,
+      "rows": 376,
       "status": "ok"
     },
     "tpex_info.json": {
@@ -38,7 +38,7 @@
     },
     "esb_info.json": {
       "label": "興櫃公司基本資料(股本/產業)",
-      "rows": 375,
+      "rows": 376,
       "status": "ok"
     },
     "tpex_rev.json": {
