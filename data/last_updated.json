@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-25 23:11:14 CST",
+  "updated_at": "2026-12-26 00:44:51 CST",
   "files": {
     "tpex_quotes.json": {
       "label": "上櫃日收盤",
       "status": "kept_previous",
-      "error": "525 Server Error: <none> for url: https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes"
+      "error": "HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out."
     },
     "tpex_val.json": {
       "label": "上櫃PE/PB/殖利率",
