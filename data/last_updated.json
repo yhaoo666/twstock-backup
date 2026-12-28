@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-29 04:15:18 CST",
+  "updated_at": "2026-12-29 07:06:18 CST",
   "files": {
     "tpex_quotes.json": {
       "label": "上櫃日收盤",
-      "status": "kept_previous",
-      "error": "525 Server Error: <none> for url: https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes"
+      "rows": 13797,
+      "status": "ok"
     },
     "tpex_val.json": {
       "label": "上櫃PE/PB/殖利率",
-      "rows": 900,
-      "status": "ok"
+      "status": "kept_previous",
+      "error": "525 Server Error: <none> for url: https://www.tpex.org.tw/openapi/v1/tpex_mainboard_peratio_analysis"
     },
     "tpex_warn.json": {
       "label": "上櫃注意股",
