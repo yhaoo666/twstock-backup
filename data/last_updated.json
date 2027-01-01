@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 00:03:20 CST",
+  "updated_at": "2027-01-02 01:39:24 CST",
   "files": {
     "tpex_quotes.json": {
       "label": "上櫃日收盤",
@@ -28,8 +28,8 @@
     },
     "esb_quotes.json": {
       "label": "興櫃最新統計",
-      "status": "kept_previous",
-      "error": "HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out."
+      "rows": 374,
+      "status": "ok"
     },
     "tpex_info.json": {
       "label": "上櫃公司基本資料(股本/產業)",
